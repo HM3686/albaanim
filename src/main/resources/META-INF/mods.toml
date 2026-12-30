@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[36,)"
+license = "MIT"
+
+[[mods]]
+modId = "albaanim"
+version = "${file.jarVersion}"
+displayName = "Alba Animations"
+description = '''
+Animaciones del jugador estilo trailer: caminata natural sin doblar el torso, agacharse sin encorvarse, vuelo creativo acostado, sentarse, cargar bloques con ambas manos y herramientas en la espalda.
+'''
+
+[[dependencies.albaanim]]
+    modId = "forge"
+    mandatory = true
+    versionRange = "[36,)"
+    ordering = "NONE"
+    side = "CLIENT"
+
+[[dependencies.albaanim]]
+    modId = "minecraft"
+    mandatory = true
+    versionRange = "[1.16.5]"
+    ordering = "NONE"
+    side = "CLIENT"
